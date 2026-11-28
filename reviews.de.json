@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-11-28T00:23:40.932Z",
+  "updatedAt": "2026-11-28T13:57:47.647Z",
   "averageRating": 4.8,
-  "totalReviews": 381,
+  "totalReviews": 382,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqkauwR1N4MuQ4jKXVIOUF2WLYdwvyzCDI0teK88gh9BwGlg7HZC5NiVF2goNS9YtoJgn8ZPcA",
+      "rating": 5,
+      "feedbackText": "Mein Auto schaltete nur noch auf einem Gang. Hier wurde mir schnell geholfen, die Reparatur ging zackig und das Preis-Leistungs-Verhältnis stimmt.",
+      "origText": "",
+      "name": "Stefan Zielgruppe",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjW37YTqHo0hV5vjCurP8g3p-ZMpJTh-dh0CJrap7ZQ3b6cS67k=s120-c-rp-mo-br100",
+      "date": "2026-11-28T11:14:31.391485Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqlJ6H6_b2lv7Bw-4FNILgygpXzPR6C2N7md1-qW3YgyJisxors2lN2BD-_RvJqSSvRNWQZ_",
       "rating": 1,
