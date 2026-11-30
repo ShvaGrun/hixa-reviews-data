@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-11-29T23:00:55.576Z",
+  "updatedAt": "2026-11-30T16:39:08.190Z",
   "averageRating": 4.8,
   "totalReviews": 382,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqmsZVTTRAyEvWfXHMHHX-hcfr46CvGJlSnjycGBB6JG58W8S-zSWuTFK1KjFPt-XK9yIRyvxw",
+      "rating": 5,
+      "feedbackText": "Meine Bestellung bei HIXA ist inzwischen angekommen. Zwar hat sich die Lieferung etwas verzögert, aber letztendlich hat alles gut geklappt. Die Ware ist angekommen und ich bin zufrieden. Vielen Dank an HIXA für die Lieferung und den Service. Ich würde jederzeit wieder bestellen!",
+      "origText": "",
+      "name": "Fehmi Cakir",
+      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWfGYkGFHFzOu3e1IpSgmUellgxotab8d6EvS-QQu98piqAQ=s120-c-rp-mo-br100",
+      "date": "2026-11-18T17:37:59.519487Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqkauwR1N4MuQ4jKXVIOUF2WLYdwvyzCDI0teK88gh9BwGlg7HZC5NiVF2goNS9YtoJgn8ZPcA",
       "rating": 5,
@@ -146,18 +158,6 @@
       "name": "Xaver Huber",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVxPCLrNYgqPravnRBL0InXVaaMtPQwmdgLWuRw9OQYxD8OAHw=s120-c-rp-mo-br100",
       "date": "2026-11-20T17:07:08.915734Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqmsZVTTRAyEvWfXHMHHX-hcfr46CvGJlSnjycGBB6JG58W8S-zSWuTFK1KjFPt-XK9yIRyvxw",
-      "rating": 1,
-      "feedbackText": "Meine persönliche Erfahrung mit HIXA GmbH in Berlin – leider sehr enttäuschend!\n\nIch habe am 11.11.2026 eine Getriebemechatronik bei HIXA bestellt und den vollständigen Kaufpreis per Banküberweisung bezahlt.\n\nSeitdem warte ich auf meine Ware. Trotz mehrfacher Nachfragen werde ich immer wieder mit derselben Aussage vertröstet: „Die Post wird die Ware heute abholen.“\n\nLeider ist bis heute nichts passiert. Ich habe weder die bestellte Ware noch eine Sendungsnummer oder einen tatsächlichen Versandnachweis erhalten.\n\nIch finde es absolut enttäuschend, dass man als zahlender Kunde ständig hingehalten wird und keine verbindlichen Informationen bekommt.\n\nSollte sich die Angelegenheit nicht umgehend klären, werde ich meine Bank kontaktieren, rechtliche Schritte prüfen und den gesamten Vorgang bei der Berliner Polizei zur Anzeige bringen.\n\nIch schreibe diese Bewertung, damit andere Kunden vor einer ähnlichen Erfahrung gewarnt sind.\n\nMein persönlicher Rat: Seien Sie vorsichtig, bevor Sie bei diesem Unternehmen per Vorkasse bezahlen.",
-      "origText": "",
-      "name": "Fehmi Cakir",
-      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocKWfGYkGFHFzOu3e1IpSgmUellgxotab8d6EvS-QQu98piqAQ=s120-c-rp-mo-br100",
-      "date": "2026-11-18T17:37:59.519487Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
