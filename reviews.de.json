@@ -1,11 +1,47 @@
 {
-  "updatedAt": "2026-12-01T07:33:11.888Z",
+  "updatedAt": "2026-12-02T14:20:17.942Z",
   "averageRating": 4.8,
-  "totalReviews": 383,
+  "totalReviews": 386,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqmF4i_T9IniUozY5bh_YbfOb5e9nvOj3esd6aXaM05aN_dCj5o6kTOyjMqhOZRRryk3Z-jVDg",
+      "rating": 5,
+      "feedbackText": "Jederzeit wieder! Wer eine kompetente Werkstatt sucht, ist hier genau richtig.",
+      "origText": "",
+      "name": "Hildegard von Berg",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWlUwYCCjhb5kFzf7iMHmAxX_P9o0s44e7GuEukS-ShJQfSK0Q=s120-c-rp-mo-br100",
+      "date": "2026-12-02T12:57:55.876092Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqnz7MZdpwUUEcNpKUV3M_tTf9aoEzr4-chAG9estOJ0vfGkg2W8KIlVXbsNepCRzkz-zExnFw",
+      "rating": 4,
+      "feedbackText": "",
+      "origText": "",
+      "name": "Victor Balan",
+      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocK86MucszM0pGZx7LOp1_MOeCPjeExGO5fMhuLMV1y2UviI7Q=s120-c-rp-mo-br100",
+      "date": "2026-12-02T09:00:07.720556Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqnsmpiH9z_MtKTWMsKUSngo25c1aqZuT2BFbUkPiLxdOj8oBW7m6S9lhmk1UAuJuvXfFdyF4A",
+      "rating": 1,
+      "feedbackText": "Bin hin für eine Zweitmeinung, für selbe angebotene Arbeit erheblich höherer Preis. Kommunikation läuft ausschließlich übers Telefon, nicht mit dem Personal vor Ort. Bei der Dringlichkeit der Reparatur wurde übertrieben und Druck gemacht, das Fahrzeug direkt vor Ort zu lassen.\nPositiv anzumerken ist, dass kein Termin notwendig war und die Diagnose zügig durchgeführt wurde.",
+      "origText": "",
+      "name": "Nora",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU6fy6KFj1NuBx3gxF9-uGXjY7hPabDt31T_lETVaX0TdTxRc8=s120-c-rp-mo-br100",
+      "date": "2026-12-01T12:34:18.334018Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqmsZVTTRAyEvWfXHMHHX-hcfr46CvGJlSnjycGBB6JG58W8S-zSWuTFK1KjFPt-XK9yIRyvxw",
       "rating": 5,
