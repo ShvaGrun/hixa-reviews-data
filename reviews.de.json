@@ -1,11 +1,35 @@
 {
-  "updatedAt": "2026-12-02T14:20:17.942Z",
+  "updatedAt": "2026-12-03T18:39:39.594Z",
   "averageRating": 4.8,
-  "totalReviews": 386,
+  "totalReviews": 387,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqkbU09Dl15YtEW3fKG-zkpXCuCQkz3gZxabw4lhozuFl_e2rdsfkVW3rKKKuAveb7laWNHxgA",
+      "rating": 1,
+      "feedbackText": "Leider kann ich es nicht empfehlen. Zum Glück habe ich nur Zeit, nicht aber Geld verloren. In meinem Fall ging es lediglich um die Reparatur der Buchse am Controller. Leider schlugen sie vor, den gesamten Controller durch einen neuen zu ersetzen, obwohl das Telefongespräch vielversprechend klang. Ein ganzer Fahrtag umsonst.",
+      "origText": "Niestety nie polecam. Na szczęście tylko straciłem czas a nie pieniądze. W moim przypadku chodziło o naprawę gniazda w sterowniku,niestety zaproponowano mi wymianę całego sterownika na nowy choć przez telefon rozmowa wydawała się być obiecująca. Dzień jazdy stracony.",
+      "name": "Jaroslaw Sasien",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVgIZcaMCTlrsPYzDau3tVQUPee7AjcgwIrydnjm1vJ-wF0Hrgs=s120-c-rp-mo-br100",
+      "date": "2026-12-03T18:14:28.899657Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqmeSO_AAU0ykH9k3nJx_dpas_A7rl5Kdc0QfRYMcrHy559z5oCU5j_MLAqqAbQcvOdf1ZGC8w",
+      "rating": 5,
+      "feedbackText": "DQ200 Mechatronik im Austausch geholt und einbauen lassen. Anna hat mir vorher anhand der Getriebenummer genau das richtige Teil rausgesucht. Passt perfekt, fährt wieder 1A.",
+      "origText": "",
+      "name": "Florian Kronenberg",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjW3-186415mPGi94cD7TXd44xIAe5NpSV2tXj5pgY-HzQecJAM=s120-c-rp-mo-br100",
+      "date": "2026-12-03T15:09:14.684329Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqmF4i_T9IniUozY5bh_YbfOb5e9nvOj3esd6aXaM05aN_dCj5o6kTOyjMqhOZRRryk3Z-jVDg",
       "rating": 5,
@@ -2246,18 +2270,6 @@
       "name": "Андрей Шамилёв",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjV78x8xfAynna60sl9akBzunTQSBBIzzKXmHg7pM3w3t94niWI=s120-c-rp-mo-br100",
       "date": "2023-07-31T20:29:27.479046Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOql__AgjNX06h5Lg0bcKwdfc-6xCUacyKEMYIw12EbVBikuWgNn3VzR4eAQiXumTVRbml67e_A",
-      "rating": 5,
-      "feedbackText": "Guter Service, alles wurde schnell und effizient erledigt.",
-      "origText": "Хороший сервис, сделали всё быстро и качественно",
-      "name": "Xsaid",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXa3cfafv1Qtatx-BeTjxaXny_8UzDVrfMjhgjaMBUvtd7_0Zk=s120-c-rp-mo-br100",
-      "date": "2023-07-31T19:39:13.916083Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
