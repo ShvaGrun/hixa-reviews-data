@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-04T14:00:00.572Z",
-  "averageRating": 4.1,
-  "totalReviews": 14,
+  "updatedAt": "2026-12-04T23:40:45.300Z",
+  "averageRating": 4.2,
+  "totalReviews": 15,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqksQC-i-_6xUEUL_GG_R6wgh76fSN7KbhNLEuimqNQuKKKawluM79cC6nIin3VuipkALR5FEQ",
+      "rating": 5,
+      "feedbackText": "všechno kolem domluvy šlo hladce, žádné zbytečné protahování. za mě dobrý dojem",
+      "origText": "",
+      "name": "Tereza Květoňová",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVrDeybNguCEaLUNBOJY2DmCOja_7i2TV9zmwf4QNR25yWnUXw=s120-c-rp-mo-br100",
+      "date": "2026-12-04T16:30:17.472859Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqnxzc1_eYBauqE2lTSB9VAna3w-PtK2kVqJZbFnSA9A1fL0wWG199_vfJwaF3pUQ0CxT31z",
       "rating": 1,

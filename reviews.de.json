@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-04T13:59:59.801Z",
+  "updatedAt": "2026-12-04T23:40:44.752Z",
   "averageRating": 4.8,
-  "totalReviews": 387,
+  "totalReviews": 388,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqkkjIEHINo8O8inF8BbTG9G5n_oLUIuM99bACq6N-_JfEwe2FtLDPfynIUs_QslgwY2jcSdZA",
+      "rating": 5,
+      "feedbackText": "Tolle Truppe, schnelle Antworten und verlässliche Garantie. Komme beim nächsten Service auf jeden Fall wieder.",
+      "origText": "",
+      "name": "Lukas Rosenwald",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWNkjSvGufNOo9ypZnPybqD93wJU2SNoJmChjrHx6OWlA92RPc=s120-c-rp-mo-br100",
+      "date": "2026-12-04T16:53:16.876284Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqkbU09Dl15YtEW3fKG-zkpXCuCQkz3gZxabw4lhozuFl_e2rdsfkVW3rKKKuAveb7laWNHxgA",
       "rating": 1,
@@ -1320,7 +1332,7 @@
       "feedbackText": "Der Workshop hat meine Erwartungen erfüllt. Ich vergebe die Höchstnote.",
       "origText": "Warsztat spełnił moje wymagania. Daje najwyższą ocenę.",
       "name": "Borys Dżonsoniuk",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUg6XAxUclZ22SuBCwUyPMdFA2HfZ7tFarVMOrC4yCHZ-Yg0hnj=s120-c-rp-mo-br100",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUg6XAxUclZ22SuBCwUyPMdFA2HfZ7tFarVMOrC4yCHZ-Yg0hnj=s120-c-rp-mo-ba12-br100",
       "date": "2024-12-19T11:14:19.164643Z",
       "replyText": "",
       "replyDate": "",
