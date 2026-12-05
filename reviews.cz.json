@@ -1,11 +1,59 @@
 {
-  "updatedAt": "2026-12-04T23:40:45.300Z",
-  "averageRating": 4.2,
-  "totalReviews": 15,
+  "updatedAt": "2026-12-05T14:04:11.503Z",
+  "averageRating": 3.7,
+  "totalReviews": 19,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqkH8UlmEGq7MZOttfT49GEHHBDjtypHPARbseoM6YSD2JDF0xkMskE85w_CqCiUkmVJ4jzbpg",
+      "rating": 1,
+      "feedbackText": "Strašný přístup, jednoznačně nejhorší servis na mechatroniku v celé zemi",
+      "origText": "",
+      "name": "SudetyTommys",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVLgEvgP73Nuw1HYk2OnUFetnhSut9Yfkdd3DLMF1SG91rg4tfNXw=s120-c-rp-mo-br100",
+      "date": "2026-12-05T09:03:35.334556Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
+    {
+      "id": "AbFvOqnMJ7IFh_rBZ-9MhdWL4TLKeE-L_sB2x_oAISJyruBGyT0HOzfnJ63P1HosnO2nOai4d_vU",
+      "rating": 1,
+      "feedbackText": "",
+      "origText": "",
+      "name": "Michael Valter",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUuwJe9TjMeEtutUBwx89zr5nlCFV11YafXaOVs_kmeJ4jXV6Y=s120-c-rp-mo-ba12-br100",
+      "date": "2026-12-05T07:56:07.081667Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
+    {
+      "id": "AbFvOqkPN-lHGDvIYPiRA_xLuJHATLROw6IURW400LCbUr3TUPdMgVAl4SaojoJPnSeE2lNIzpRZWw",
+      "rating": 1,
+      "feedbackText": "",
+      "origText": "",
+      "name": "Mike Pretlik",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVvfCkUUdP1Xr-w9fb_ptNYdBOEN173IlCyP4D3HX_bfYmB40t2tg=s120-c-rp-mo-ba12-br100",
+      "date": "2026-12-05T06:44:49.488938Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
+    {
+      "id": "AbFvOqkfLPTaSC7NVZo_iMMNHmKsmcFyNW-B4o4a6g35prYmVKdkw457Sep5QMe2TJvHZ6sHvo0X_Q",
+      "rating": 5,
+      "feedbackText": "diky za trpelivost, mel jsem spoustu blbejch dotazu a vsechno se v klidu vyresilo",
+      "origText": "",
+      "name": "Tomáš Sladký",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVkHTmhOQBmYoZqmggDDnumUGhIiNXO5PhGBzVbS7EY1D9RkfM=s120-c-rp-mo-br100",
+      "date": "2026-12-05T01:28:44.842494Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqksQC-i-_6xUEUL_GG_R6wgh76fSN7KbhNLEuimqNQuKKKawluM79cC6nIin3VuipkALR5FEQ",
       "rating": 5,

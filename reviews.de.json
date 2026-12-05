@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-04T23:40:44.752Z",
+  "updatedAt": "2026-12-05T14:04:10.856Z",
   "averageRating": 4.8,
-  "totalReviews": 388,
+  "totalReviews": 389,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqmLw1GUcQwoElkJyicHObcGFjiV3TJOZxisB7Ob8DKYelD3g7NTAmEiD2xImXyCGPgpxN2FBg",
+      "rating": 5,
+      "feedbackText": "schnelle antworten, gute arbeit, 5 sterne",
+      "origText": "",
+      "name": "Hannah Zuckerschnute",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU8Jetrs2KhJfJQS4im3kN6IL0FGJFSRKmXE2jL_7D3Kd7m3ZI=s120-c-rp-mo-br100",
+      "date": "2026-12-05T03:22:18.637066Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqkkjIEHINo8O8inF8BbTG9G5n_oLUIuM99bACq6N-_JfEwe2FtLDPfynIUs_QslgwY2jcSdZA",
       "rating": 5,
