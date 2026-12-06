@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-05T22:57:33.400Z",
-  "averageRating": 3.7,
-  "totalReviews": 19,
+  "updatedAt": "2026-12-06T14:14:04.004Z",
+  "averageRating": 3.8,
+  "totalReviews": 20,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqmHE_5HgM1W9shw9CKC9yYSDg5w7i0LexMgILQstAmdevkuP7y57sy6n_YhOmD501z12zH2",
+      "rating": 5,
+      "feedbackText": "rychlovka, zadny zdrzovani. s annou pres whatsapp v pohode",
+      "origText": "",
+      "name": "Štěpán Křižanovský",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWvyPmyKspAwazlmFtGK8NUTFASGTj8XX5AD-f0T74EA_kLjtU=s120-c-rp-mo-br100",
+      "date": "2026-12-06T00:15:20.044295Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqkH8UlmEGq7MZOttfT49GEHHBDjtypHPARbseoM6YSD2JDF0xkMskE85w_CqCiUkmVJ4jzbpg",
       "rating": 1,

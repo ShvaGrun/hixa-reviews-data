@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-05T22:57:32.758Z",
+  "updatedAt": "2026-12-06T14:14:03.532Z",
   "averageRating": 4.8,
-  "totalReviews": 389,
+  "totalReviews": 390,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqlu8MKmkmjIxtDWhAouLR5qMq_urh9iIOTGvGZuBhU0EQVZVQ3CuLnmF9XNKbbrcmymR3vUDg",
+      "rating": 5,
+      "feedbackText": "danke an Vladislav für die schnelle klärung, alles unkompliziert👍",
+      "origText": "",
+      "name": "Florian von Berg",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUL0eNJvPpnXdGBjnufYC-dsZa76Fia19KT3se91tZXOog5feo=s120-c-rp-mo-br100",
+      "date": "2026-12-06T03:31:15.278227Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqmLw1GUcQwoElkJyicHObcGFjiV3TJOZxisB7Ob8DKYelD3g7NTAmEiD2xImXyCGPgpxN2FBg",
       "rating": 5,
