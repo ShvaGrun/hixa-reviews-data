@@ -1,11 +1,35 @@
 {
-  "updatedAt": "2026-12-06T23:06:52.402Z",
+  "updatedAt": "2026-12-07T16:44:13.770Z",
   "averageRating": 4.8,
-  "totalReviews": 390,
+  "totalReviews": 392,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqnGkHwkYxykTA1ww9m1_eNyU4_JK3ZJPjmdpwevyNwq5Fck593vszkDUf1G8LIomCqYKUza",
+      "rating": 1,
+      "feedbackText": "Am 27.11. einen Termin für Getriebeölwechsel angefragt. Direkt einen Rückruf bekommen und einen Termin für den 07.12. um 10 Uhr ausgemacht. Auftragsunterlagen geschickt bekommen und digital unterschrieben.\nVor Ort dann mehrmals am Empfang stehen gelassen worden und dann irgendwann gesagt bekommen, dass heute kein Getriebeöl gewechselt werden kann und der Herr, mit dem der Termin gemacht wurde, im Urlaub sei (Nachdem ich nachgefragt habe, ob der Herr am Empfang das sei). Auf mein bestimmtes Auftreten hin dann mit hin und her doch irgendwie angeblich Zeit dafür. Wahrscheinlich nur, weil ich meinte, dass ich extra aus Hannover dafür angereist bin.\nNein, danke. Nicht zu empfehlen.\nZur Arbeit kann ich nichts sagen, aber der Kundenumgang ist unterste Schublade.",
+      "origText": "",
+      "name": "Marvin L",
+      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLlp4B2SW-5-TSm6aU3xkQw2mnYT3uL4Gggx0RNXlDhF1WpqA=s120-c-rp-mo-ba12-br100",
+      "date": "2026-12-07T08:50:22.202014Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqncH1z9_yLmEl8tzlphD0zqgcrtYsDxBGjZ8y10uep_PtezMUO8y8iDPKfyJHrl-JbMBHZN5g",
+      "rating": 5,
+      "feedbackText": "Hat alles super geklappt, Wagen fährt wieder einwandfrei.",
+      "origText": "",
+      "name": "Torsten Donnerwetter",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVu4Ix10vR_szJXKyiqQrDYcFv8hkBcCwhcXSLwQWUk2A7o3GA=s120-c-rp-mo-br100",
+      "date": "2026-12-07T01:06:52.881366Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqlu8MKmkmjIxtDWhAouLR5qMq_urh9iIOTGvGZuBhU0EQVZVQ3CuLnmF9XNKbbrcmymR3vUDg",
       "rating": 5,
@@ -1823,8 +1847,8 @@
       "rating": 5,
       "feedbackText": "Vielen Dank an den HiXa-Autoservice, alles hat super funktioniert, die Jungs haben alles blitzschnell erledigt.",
       "origText": "Hvala lijepa autoservisu HiXa, sve radi odlično, dečki su super uradili sve brzo",
-      "name": "Михайло Дзюбій",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU6ePMDX0eAIdzUSHRilAdYEWtyIO-h0J82EzZiD55xi5y95xc=s120-c-rp-mo-br100",
+      "name": "Ein Google-Nutzer",
+      "photoUrl": "https://lh3.googleusercontent.com/a/default-user=s120-c-br100",
       "date": "2023-12-24T20:40:00.078953Z",
       "replyText": "",
       "replyDate": "",

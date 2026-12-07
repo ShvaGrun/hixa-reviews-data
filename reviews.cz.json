@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-06T23:06:52.857Z",
-  "averageRating": 3.8,
-  "totalReviews": 20,
+  "updatedAt": "2026-12-07T16:44:14.391Z",
+  "averageRating": 3.9,
+  "totalReviews": 21,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqkTho3aXJgzH-3ebCQXacOptlQZF_NamVyJiGbGYn4rS_YJHpC0afDtAfehR2NzGEd60kypHA",
+      "rating": 5,
+      "feedbackText": "Dlouhodobě jsem řešil potíže s převodovkou a nikdo si s tím nevěděl rady. Pomohli mi až tady.",
+      "origText": "",
+      "name": "Kryštof Blesk",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVPN0x-OofK6FFJi-jTbUaZGShdfV3xShmuzxi7akA1DNv2vi4=s120-c-rp-mo-br100",
+      "date": "2026-12-07T01:02:30.757002Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqmHE_5HgM1W9shw9CKC9yYSDg5w7i0LexMgILQstAmdevkuP7y57sy6n_YhOmD501z12zH2",
       "rating": 5,
