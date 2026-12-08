@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-07T16:44:14.391Z",
+  "updatedAt": "2026-12-08T05:34:26.040Z",
   "averageRating": 3.9,
-  "totalReviews": 21,
+  "totalReviews": 22,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqnimotv5i0YcrV4baerDWK5si844n2wzKlVm4P23ZbCkyWjj6sHB8JAVdz_fBIDikjxWq9F",
+      "rating": 5,
+      "feedbackText": "Měl jsem na Superbu DQ250 a při podřazování to fakt kopalo. Jinde chtěli hned měnit celou skříň za šílený prachy. Tady nejdřív koukli co tomu je, vyměnili hydrauliku a pohoda. Maks mi pak ukázal výpis ze stolice, aspoň vím za co jsem platil.",
+      "origText": "",
+      "name": "Štěpán Dobromysl",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVdIkKIhEkJSET3M4zbhbSdSIAeEqVy08B5RzVgUe1er7FVF8o=s120-c-rp-mo-br100",
+      "date": "2026-12-08T00:37:40.130513Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqkTho3aXJgzH-3ebCQXacOptlQZF_NamVyJiGbGYn4rS_YJHpC0afDtAfehR2NzGEd60kypHA",
       "rating": 5,

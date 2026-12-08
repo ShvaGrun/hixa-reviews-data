@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-07T16:44:13.770Z",
+  "updatedAt": "2026-12-08T05:34:25.503Z",
   "averageRating": 4.8,
-  "totalReviews": 392,
+  "totalReviews": 393,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqmhZvJeORxBJzr1VENK8ofRQzg2sMKQN4VHb8WnVHQvw8DSMe3ith-nmfkqgrIqGETYIIzK",
+      "rating": 5,
+      "feedbackText": "Einfach top, danke Jungs!",
+      "origText": "",
+      "name": "Felix Gutherz",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXp6Ccof_igpp24Rov0WmAgQz6MOC8UikRgYcSDfP3cjHhaIvw=s120-c-rp-mo-br100",
+      "date": "2026-12-08T00:26:12.200677Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqnGkHwkYxykTA1ww9m1_eNyU4_JK3ZJPjmdpwevyNwq5Fck593vszkDUf1G8LIomCqYKUza",
       "rating": 1,
