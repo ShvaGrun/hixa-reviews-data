@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-09T02:19:37.448Z",
+  "updatedAt": "2026-12-09T18:45:14.052Z",
   "averageRating": 4.8,
-  "totalReviews": 392,
+  "totalReviews": 391,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqlJbIbcQOa4LHkofIQc0coZhCipyoKPit-e74GLPaokRo_kuQIml-vFui3HL-xEEm73fA0TIA",
+      "rating": 1,
+      "feedbackText": "NO GO\n\nIm Oktober 2026 habe ich bei HIXA eine generalüberholte DSG-Mechatronik DQ200 für 1.218,99 € gekauft und bezahlt.\nSchon nach kurzer Zeit ist erneut ein Problem aufgetreten. Deshalb habe ich die Mechatronik wieder zu HIXA gebracht, um den Fehler überprüfen zu lassen.\nAnstatt sich zunächst mit dem Garantieanspruch auseinanderzusetzen, wurde von mir eine zusätzliche Zahlung von 396 € verlangt, nur damit überhaupt eine Diagnose durchgeführt wird. Damit war ich nicht einverstanden und habe meine Mechatronik wieder mitgenommen.\n\nBesonders enttäuschend fand ich den Umgang mit mir als Kunden. Ich hätte nach einer so teuren Reparatur und der beworbenen zweijährigen Garantie einen anderen Kundenservice erwartet.\nWenn ein Produkt nach so kurzer Zeit erneut Probleme macht, erwarte ich Unterstützung und eine faire Lösung und nicht direkt die nächste Zahlungsforderung.\nLeider kann ich meine bisherige Erfahrung mit HIXA nicht empfehlen. Ich hoffe, dass die Geschäftsleitung diesen Fall ernst nimmt und ihre Kunden künftig besser behandelt.",
+      "origText": "",
+      "name": "BINNI K",
+      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI4qJcCi6sfd-cWP4RXz6qnPZJgjwzyCe9okQiruns68PW89w=s120-c-rp-mo-br100",
+      "date": "2026-12-09T17:04:13.862377Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqmhZvJeORxBJzr1VENK8ofRQzg2sMKQN4VHb8WnVHQvw8DSMe3ith-nmfkqgrIqGETYIIzK",
       "rating": 5,

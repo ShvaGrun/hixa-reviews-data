@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-09T02:19:37.923Z",
-  "averageRating": 3.9,
-  "totalReviews": 22,
+  "updatedAt": "2026-12-09T18:45:14.531Z",
+  "averageRating": 4,
+  "totalReviews": 23,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqk7vGdfuMPC5x3hYhyuNV0ceH14LIGDpzYMKvSdyfq8xwtLz9zN_y3gr2FrUCE3R6ane1DQyw",
+      "rating": 5,
+      "feedbackText": "děkuju všem v hixa za opravu auta, zase muzu vyrazit bez obav",
+      "origText": "",
+      "name": "Ondřej Sluníčko",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVfSgHz5Y56vXn8bxVzGjINmSFgR2oTI01M8Apj3LfI-AOSlis=s120-c-rp-mo-br100",
+      "date": "2026-12-09T02:23:12.440890Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqnimotv5i0YcrV4baerDWK5si844n2wzKlVm4P23ZbCkyWjj6sHB8JAVdz_fBIDikjxWq9F",
       "rating": 5,
