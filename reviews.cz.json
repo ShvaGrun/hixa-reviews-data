@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-09T18:45:14.531Z",
+  "updatedAt": "2026-12-10T20:39:11.209Z",
   "averageRating": 4,
-  "totalReviews": 23,
+  "totalReviews": 24,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqmxS96hRRbpqQxJOdjj1RQBENTw9m35LZY4667RLWX2f0KqYA5mX2-SA_EJaoigdD3ADCXrvw",
+      "rating": 5,
+      "feedbackText": "(Přeloženo Googlem) vyměnili konektor a olej na počkání, celkem v pohodě\n\n(Původní)\nvymenili konektor a olej na pockani, celkem v pohode",
+      "origText": "",
+      "name": "Jan Chodník",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVT9xkvWZQ8TpI0VXZs3xaN76HxxAC5cWEDg39XSLa4X8w6JLc=s120-c-rp-mo-ba12-br100",
+      "date": "2026-12-10T18:29:37.434380Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqk7vGdfuMPC5x3hYhyuNV0ceH14LIGDpzYMKvSdyfq8xwtLz9zN_y3gr2FrUCE3R6ane1DQyw",
       "rating": 5,
