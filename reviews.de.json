@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-11T21:45:50.204Z",
+  "updatedAt": "2026-12-12T20:28:59.279Z",
   "averageRating": 4.8,
-  "totalReviews": 390,
+  "totalReviews": 391,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqlXmEcppx1av6exps5UIuD8QXbFhLZSNU3XfYwH_U0Sx6OiaIp4hDjalY63va1Iz6UW4N-hnw",
+      "rating": 1,
+      "feedbackText": "Sehr schlechte Erfahrung mit diesem Unternehmen. Ich kann eine Zusammenarbeit leider nicht empfehlen.\n\nIch habe eine Mechatronik für meinen Audi gekauft und dafür 1.800 € bezahlt. Nach dem Einbau konnte die Mechatronik nicht mit dem Fahrzeug kommunizieren und funktionierte nicht wie vorgesehen. Letztendlich musste ich bei einer autorisierten Audi-Werkstatt eine andere Mechatronik einbauen lassen. Erst danach funktionierte mein Fahrzeug wieder einwandfrei.\n\nAls ich die Rückgabe der gekauften Mechatronik und eine Rückerstattung des Kaufpreises verlangte, wurde mein Anliegen abgelehnt. Das Unternehmen behauptet, die Mechatronik sei in Ordnung, da sie mit dem eigenen Diagnosesystem kommuniziert und dort keinen technischen Defekt aufweist. Tatsache ist jedoch, dass sie in meinem Fahrzeug nicht funktioniert hat.\n\nIch habe versucht, eine faire Lösung zu finden und sogar gefragt, welchen Betrag das Unternehmen mir für einen Rückkauf anbieten würde. Auch dazu war das Unternehmen nicht bereit.\n\nBesonders enttäuschend fand ich den Umgang mit mir als Kunden und die fehlende Bereitschaft, eine vernünftige Lösung zu finden. Nicht einmal die Versandkosten für die Rücksendung meiner eigenen Mechatronik wollte das Unternehmen übernehmen.\n\nMeiner Meinung nach ist ein solcher Umgang mit Kunden weder professionell noch verantwortungsvoll. Ich habe viel Zeit, Geld und Nerven verloren.\n\nAufgrund dieser Erfahrung würde ich bei diesem Unternehmen nicht noch einmal kaufen und kann es anderen Kunden nicht empfehlen.",
+      "origText": "",
+      "name": "Fuad Sabic",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVLSe5ALHldaTVtpKiiFPNKHD4o0rB7SyNvMR6GegyD9T86prPz=s120-c-rp-mo-br100",
+      "date": "2026-12-12T12:24:56.330536Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOql7bDkGOeNLFRk83drlzCXpMk8lU1mb7UCa5tfJc5A9St99dwiAl-tGS-HudDX9_etmQjku",
       "rating": 1,
@@ -206,30 +218,6 @@
       "name": "Heinrich Stifter",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUVWM6u0qcoFG4UR8cnbu975k3oxcxOU0RwG9hASMJKB1oXhQQ=s120-c-rp-mo-br100",
       "date": "2026-11-25T21:55:47.487932Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqnk0tAosPy5rJ7yNOMcNz6U7GqlCT7DZ_QGhvGERRYweagFFM1jfQ-PEYQFQggAXHtw2dLw0A",
-      "rating": 1,
-      "feedbackText": "Leider kann ich dieses Unternehmen nicht empfehlen. Eine sehr enttäuschende Erfahrung! Trotz der Zusicherung, dass die Mechatronik fachgerecht überholt wurde und in gutem Zustand sei, kam es nach dem Einbau weiterhin zu Problemen.\n\nSo sollte man nicht mit Kunden umgehen. Ich würde mir wünschen, dass das Unternehmen mehr Verantwortung für seine Arbeit übernimmt und seine Kunden nicht mit solchen Problemen zurücklässt.",
-      "origText": "",
-      "name": "lolo Alasaad",
-      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLMnjOy9ZWoW1Lm74xhIXPA8UJdy8f7ZnS2gxBIWsTSKgU857k=s120-c-rp-mo-br100",
-      "date": "2026-11-24T19:20:52.993113Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqnh-qkplEnmga9sB6JVjk7UMVgKKccc-eyl6pgfUlod6ey1F0BCuC-MNtxgibnWzQ77kqMD",
-      "rating": 1,
-      "feedbackText": "Bin gar nicht zu frieden viel Zuviel Zeit verloren trotzdem nicht repariert",
-      "origText": "",
-      "name": "Ahmad Daqqaq",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXyNEI9ajOZYHEZzB62ecA0ZxzFRzolYjvfiLLr42uotdUOOhlz=s120-c-rp-mo-br100",
-      "date": "2026-11-24T14:04:03.086692Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
