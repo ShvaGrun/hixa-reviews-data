@@ -1,11 +1,35 @@
 {
-  "updatedAt": "2026-12-12T20:28:59.784Z",
-  "averageRating": 4,
-  "totalReviews": 24,
+  "updatedAt": "2026-12-13T19:46:01.774Z",
+  "averageRating": 4.1,
+  "totalReviews": 26,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqlfrTlz5NxawgldrRjAARqFb9AaIYY66veOA1cSPrhO_WomdM8K7MDpezf_Mj1q__4MRGrejw",
+      "rating": 5,
+      "feedbackText": "měla jsem po jízdě divný pocit od skříně, tady se na to podívali hned a bylo klid",
+      "origText": "",
+      "name": "Božena Kovářová",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXyRF6K-viCZdhnHIenWPY06Pzu4kjIBwh4grltMxqUW6OFRNw=s120-c-rp-mo-br100",
+      "date": "2026-12-12T23:20:43.348231Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
+    {
+      "id": "AbFvOqkxVOngiQYtEn8ltPJcK5qRx7xAXuN7klkHRnEU-NADyIvq7UOlxco9m4n5SNqQzCZgHb-JdQ",
+      "rating": 5,
+      "feedbackText": "Líbilo se mi, že hned řekli, co se dá dělat a co už nemá cenu. Takhle má vypadat normální jednání se zákazníkem👍",
+      "origText": "",
+      "name": "František Hnojník",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVC8PtgugAJ4Pmn8D6OM9uboC3Kh0mcp0jLwVc_VGLn_iLeDA=s120-c-rp-mo-br100",
+      "date": "2026-12-12T23:15:28.884206Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqmxS96hRRbpqQxJOdjj1RQBENTw9m35LZY4667RLWX2f0KqYA5mX2-SA_EJaoigdD3ADCXrvw",
       "rating": 5,
