@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T00:58:05.349Z",
+  "updatedAt": "2026-12-16T15:51:30.712Z",
   "averageRating": 4.8,
-  "totalReviews": 391,
+  "totalReviews": 392,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -38,6 +38,18 @@
       "name": "BINNI K",
       "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI4qJcCi6sfd-cWP4RXz6qnPZJgjwzyCe9okQiruns68PW89w=s120-c-rp-mo-br100",
       "date": "2026-12-09T17:04:13.862377Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqnMTSclmkrydkjaSFPJ07bh0JxwZye_rjMWpFL6SDnBYFb-vYXotDPnsfheGTeCGrAv_HZIpQ",
+      "rating": 5,
+      "feedbackText": "hatte beim anfahren immer so ein unangenehmes ruckeln. katerina hat alles super schnell organisiert, getriebe wurde überholt und jetzt schaltet er wieder butterweich",
+      "origText": "",
+      "name": "Felix Glückskind",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU3CM9cyVk3baK0iNhc_fjWmBniFSpTtABpq-yCf2EUvqt3V6g=s120-c-rp-mo-br100",
+      "date": "2026-12-09T03:20:10.836755Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
