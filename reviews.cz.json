@@ -1,11 +1,35 @@
 {
-  "updatedAt": "2026-12-14T22:02:00.777Z",
+  "updatedAt": "2026-12-16T00:58:05.878Z",
   "averageRating": 4.1,
-  "totalReviews": 26,
+  "totalReviews": 28,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqn5MzY_anuY6vjk_tfi55tLaOJDJKn-tj1PEFmlB8DpY9MfszZbtLC3v1VipwCiliew1OQTNQ",
+      "rating": 5,
+      "feedbackText": "posilal jsem jednotku z brna postou. ksenia napsala jak to zabalit, za tri dny byla zpatky u mechanika. zatim cajk",
+      "origText": "",
+      "name": "Jan Skřivánek",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWlF3LweFQa0OzVqCYfVlZhp_ut2kXd9gI0HM-54vGpbxBZZnU=s120-c-rp-mo-br100",
+      "date": "2026-12-15T21:32:46.992850Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
+    {
+      "id": "AbFvOqmx8fI5qGzH7121ypuZ-7i8c-l8aIZuTswRqkiHWEtLda1OtMqVd-BuXPOpUGhnWnlJXP-EmQ",
+      "rating": 5,
+      "feedbackText": "rychle vyresena dq200 v praze, auto zase radi jak ma. diky moc",
+      "origText": "",
+      "name": "Jaroslav Zlý",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWUn9NbXaszcoy0Z7I0T_ELjqzxcmSy9mO_GLKs8a88YsjJ1j0=s120-c-rp-mo-br100",
+      "date": "2026-12-15T11:04:26.501698Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqlfrTlz5NxawgldrRjAARqFb9AaIYY66veOA1cSPrhO_WomdM8K7MDpezf_Mj1q__4MRGrejw",
       "rating": 5,
