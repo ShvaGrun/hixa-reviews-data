@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T11:30:14.032Z",
-  "averageRating": 4.8,
-  "totalReviews": 391,
+  "updatedAt": "2026-12-17T21:00:10.781Z",
+  "averageRating": 4.9,
+  "totalReviews": 390,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -26,6 +26,18 @@
       "name": "Emrah Cinar",
       "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI01tyhCzBTqlfapfoCg-PxDXtZkRpgamdaefPtvDFJboXjTQ=s120-c-rp-mo-br100",
       "date": "2026-12-10T13:23:47.261717Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqlpHxhIEjdFTCztyUllfxJK7rQWsvBHZB7nXY9QeOXLzdeuuOXtonoHHkBIBQnw7VN_piyCuA",
+      "rating": 5,
+      "feedbackText": "Maks hat sofort gesehen was los ist und zügig geholfen. Top Mann.",
+      "origText": "",
+      "name": "Felix Glückskind",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXmJjTwEuH3edUshfv9DHi3vnovvY1IzPG37Ox1A6KW6oh2MC4=s120-c-rp-mo-br100",
+      "date": "2026-12-09T23:07:40.500262Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
