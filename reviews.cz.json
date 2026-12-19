@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-19T10:31:03.637Z",
-  "averageRating": 4.2,
-  "totalReviews": 31,
+  "updatedAt": "2026-12-19T20:04:07.367Z",
+  "averageRating": 4.3,
+  "totalReviews": 32,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqm4yelnVaqwg1IauFxGT13IzFZqdaSroclGHuBCw8ZHHCANG-mL1veeHyntCmd_W1zxKrHOtg",
+      "rating": 5,
+      "feedbackText": "děkuju vám za opravu mého auta, konečně se zas dá jezdit po dálnici v klidu",
+      "origText": "",
+      "name": "Jakub Miláček",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVL1NgbTGgMDl4r1FjXvqlj2CKpv1WgK2sFnqT5xlEF-uTRZRI=s120-c-rp-mo-br100",
+      "date": "2026-12-19T15:50:13.314933Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqlxMfQguN_nq2nbvmOdlfY0cLO0mGl2gQuaiC8rCo3nX06OWgX9wrWzqw93umqid_Hzx95Q5Q",
       "rating": 5,
@@ -23,8 +35,8 @@
       "rating": 5,
       "feedbackText": "(Přeloženo Googlem) ceny jsou normalni, po diagnostice rekli kolik max a vic nechteli. levnejsi nez nova jednotka u prodejce\n\n(Původní)\nceny normalni, po diagnostice rekli kolik max a vic nechteli. levnejsi nez nova jednotka u dealera",
       "origText": "",
-      "name": "Uživatel Googlu",
-      "photoUrl": "https://lh3.googleusercontent.com/a/default-user=s120-c-br100",
+      "name": "Václav Havel",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXzzhZM8VRscG77tlSWv4UhQ5fnuB1KGNKhROR3ycapgSIOYj4=s120-c-rp-mo-br100",
       "date": "2026-12-17T09:54:45.183356Z",
       "replyText": "",
       "replyDate": "",

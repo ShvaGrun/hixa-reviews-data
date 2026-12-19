@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-19T10:31:02.968Z",
+  "updatedAt": "2026-12-19T20:04:06.781Z",
   "averageRating": 4.9,
-  "totalReviews": 389,
+  "totalReviews": 390,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqlc1wWbvsg3U0wp6bT4y7unCyN1XYy0G877LGYzoZnx2eX1ojiDrx9VZNOK1_dwo12zxN7ioQ",
+      "rating": 5,
+      "feedbackText": "anfahrt war ewig wegen stau aber service vor ort echt klasse. anna hat alles schnell abgewickelt",
+      "origText": "",
+      "name": "Wolfgang Weber",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUDWqeiZlHKNCfv3GRbCw2HLep7AP26SGMBRFePOFtCu0n6ul8=s120-c-rp-mo-br100",
+      "date": "2026-12-19T11:36:23.743715Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqlq5lLrMknuKyoJM9Lf7XkjbT3fFc8YY1jxGf7-QNUxTBH_diDWbI6wKYncJ1gi8qzAxeL7",
       "rating": 1,
@@ -26,18 +38,6 @@
       "name": "Gerhard Schröder",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWYXVOy_NmGoclnh7rmSOOFhQ-fHKkLg56a5gyxWZG1QCM31Es=s120-c-rp-mo-br100",
       "date": "2026-12-17T09:57:24.774303Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqnmVFybrPfjaFZFChxqvSjtqwfpGfIhWIrc0tmi0N8kMskSGgfD08i2XQ3DjnnJSZGFfDfhGQ",
-      "rating": 5,
-      "feedbackText": "Starke Werkstatt, faire Preise, nette Leute. Mehr braucht man nicht",
-      "origText": "",
-      "name": "Ein Google-Nutzer",
-      "photoUrl": "https://lh3.googleusercontent.com/a/default-user=s120-c-br100",
-      "date": "2026-12-17T06:28:34.832376Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
@@ -1130,6 +1130,18 @@
       "name": "GiS",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWioMtPV04Uojw4I331cZXM66zkem1Q9mnoC3Mvcu5KkXYWJXaWuw=s120-c-rp-mo-ba12-br100",
       "date": "2025-09-30T12:24:15.100933Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqkjKTYMJQWpVH_uTRsOGPsXtmrVqACfxmB9qOrkqKNxx-A9fw-UuDQ-J5Jbm2521bf-yqSsyA",
+      "rating": 1,
+      "feedbackText": "ACHTUNG sehr schlechte Erfahrung und jedes Wort stimmt zu 100 Prozent!!!!!!(ich möchte meine Erfahrung mit Hixa teilen um andere zu schützen).\nDq200 Golf 7,insgesamt ca.1600-1800 bisher ausgegeben und 2. mal Mechatronik per Post eingeschickt, zurückbekommen, eingebaut und nach einer Woche wieder kaputt mit Ausfallzeiten von insgesamt 15 Wochen.( 2 mal beim Auslesen Druckspeicher Fehler, keinen Druck).\nImmer wird behauptet die anderen seien Schuld zb kfz Meister, die nicht richtig einbauen.\nKosten für Ein/Ausbau übernehmen die nicht. Sie meinte ich soll den Wagen zu Ihnen bringen, eine Distanz von ca 500 km.\nNun wollen sie  das ich die Mechatronik ein 3.mal per Post schicke, mache ich natürlich nicht, da wieder insgesamt ca. 400/500 Euro anfallen (Einbau/Ausbau etc plus Ausfallzeiten). Anna und Pavel sind die Ansprechpartner, die nie ans Tel. gehen (immer im Meeting).\nAls ich das 1.mal die Mechatronik geschickt hatte und anhand der Bewertungen auf Google (leider zu spät) gemerkt habe wie unseriös die Firma ist, habe ich Anna gebeten meine kaputte Mechatronik auf meine Kosten wieder zurückzuschicken, hat sie nicht gemacht und ist am Telefon laut geworden, sodass ich keine andere Wahl hatte.\nMeine Kfz Werkstatt kann das alles bezeugen.Die schlimmste Erfahrung bisher in meinem Leben.",
+      "origText": "",
+      "name": "arian dervishaj",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjW-nEaniglaK7hjTJxfFWLOtwk8cHs-wsMkiRxGa-TytnF5fgd0=s120-c-rp-mo-br100",
+      "date": "2025-05-16T12:29:35.734589Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
