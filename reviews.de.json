@@ -1,19 +1,55 @@
 {
-  "updatedAt": "2026-12-18T20:58:23.633Z",
+  "updatedAt": "2026-12-19T10:31:02.968Z",
   "averageRating": 4.9,
-  "totalReviews": 390,
+  "totalReviews": 389,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
     {
-      "id": "AbFvOqlXmEcppx1av6exps5UIuD8QXbFhLZSNU3XfYwH_U0Sx6OiaIp4hDjalY63va1Iz6UW4N-hnw",
+      "id": "AbFvOqlq5lLrMknuKyoJM9Lf7XkjbT3fFc8YY1jxGf7-QNUxTBH_diDWbI6wKYncJ1gi8qzAxeL7",
       "rating": 1,
-      "feedbackText": "Sehr schlechte Erfahrung mit diesem Unternehmen. Ich kann eine Zusammenarbeit leider nicht empfehlen.\n\nIch habe eine Mechatronik für meinen Audi gekauft und dafür 1.800 € bezahlt. Nach dem Einbau konnte die Mechatronik nicht mit dem Fahrzeug kommunizieren und funktionierte nicht wie vorgesehen. Letztendlich musste ich bei einer autorisierten Audi-Werkstatt eine andere Mechatronik einbauen lassen. Erst danach funktionierte mein Fahrzeug wieder einwandfrei.\n\nAls ich die Rückgabe der gekauften Mechatronik und eine Rückerstattung des Kaufpreises verlangte, wurde mein Anliegen abgelehnt. Das Unternehmen behauptet, die Mechatronik sei in Ordnung, da sie mit dem eigenen Diagnosesystem kommuniziert und dort keinen technischen Defekt aufweist. Tatsache ist jedoch, dass sie in meinem Fahrzeug nicht funktioniert hat.\n\nIch habe versucht, eine faire Lösung zu finden und sogar gefragt, welchen Betrag das Unternehmen mir für einen Rückkauf anbieten würde. Auch dazu war das Unternehmen nicht bereit.\n\nBesonders enttäuschend fand ich den Umgang mit mir als Kunden und die fehlende Bereitschaft, eine vernünftige Lösung zu finden. Nicht einmal die Versandkosten für die Rücksendung meiner eigenen Mechatronik wollte das Unternehmen übernehmen.\n\nMeiner Meinung nach ist ein solcher Umgang mit Kunden weder professionell noch verantwortungsvoll. Ich habe viel Zeit, Geld und Nerven verloren.\n\nAufgrund dieser Erfahrung würde ich bei diesem Unternehmen nicht noch einmal kaufen und kann es anderen Kunden nicht empfehlen.",
+      "feedbackText": "Leider muss ich mich den vorherigen Rezensionen anschließen.\nDer Umgang vor Ort mit den Kunden ist eine absolute Zumutung. Bereits bei der Abgabe meines Fahrzeugs wurde ich unfreundlich empfangen.\n\nIch habe HIXA mit einer Programmierung meines DQ250 beauftragt. Im Vorfeld wurde mir telefonisch bestätigt, dass dies möglich ist.\n\nNach gut einem Monat durfte ich mein Fahrzeug wieder abholen.\n\nVor Ort wurde mir mitgeteilt, dass ich die Rechnung in Bar zu begleichen habe. Ich machte den Mitarbeiter auf den QR-Code auf der Rechnung für eine Überweisung aufmerksam. Die Rechnung habe ich per Sofort-Überweisung gezahlt und musste dennoch eine Stunde warten, bevor ich meinen Fahrzeugschlüssel bekam. In der Werkstatt spricht niemand mit dem Kunden, auch keiner der Verantwortlichen/ Manager. Vor Ort wird alles telefonisch über die Serviceberatung abgewickelt.\n\nIn der abschließenden schriftlichen Diagnose wurde vermerkt, dass die Kundenbeschwerden behoben wurden. Probefahrt 5-15 km\n\nDann die Ernüchterung, nach nicht einmal 2 Kilometern Fahrt traten die selben wieder auf. Nachträglich erfuhr ich telefonisch über die Serviceberaterin, dass dies bei der Probefahrt schon aufgefallen sein soll.\nGrund hierfür wurde eine rutschende Kupplung genannt. Die Kupplung ist neu und eine Diagnose am nächsten Tag hat gezeigt, dass die Kupplung nicht die Ursache ist.\n\nDes Weiteren wurde mir telefonisch mitgeteilt, dass der Fehlerspeicher im Getriebe leer sei. Die Fehlercodes wurden lediglich von der Werkstatt gelöscht.\nDie selben Fehlercodes sind auch nach der Programmierung wiedergekehrt.\n\nIm Steuergerät der Mechatronik sehe ich, dass eine Programmierung stattgefunden hat. Jedoch war diese nicht erfolgreich.\nVielleicht sollte man sowas offen mit dem Kunden kommunizieren.\n\nZusammenfassend kann ich sagen, unfreundliche Mitarbeiter vor Ort, lange Wartezeiten vor Ort und bei der Reparatur, Werkstattauftrag nicht erfüllt.",
       "origText": "",
-      "name": "Fuad Sabic",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVLSe5ALHldaTVtpKiiFPNKHD4o0rB7SyNvMR6GegyD9T86prPz=s120-c-rp-mo-br100",
-      "date": "2026-12-12T12:24:56.330536Z",
+      "name": "interessiert nicht",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXQFe4Y1qWIh0MetdWbKs0kPMjuwhJGvUM0lWTgWYGVb_-RnfDn=s120-c-rp-mo-ba12-br100",
+      "date": "2026-12-18T13:47:43.030623Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqkGllFvT5r70H2vNiIta1PHCPQtZbwvZ9jvgO5IDrENd2XRXRw5uhfRXZr4bNU10tC-46fLqA",
+      "rating": 5,
+      "feedbackText": "Mit DSG Fehler direkt hingefahren. Maks hat ausgelesen, Fehler gefunden und die Mechatronik am selben Tag getauscht. 2 Jahre Garantie gibt es auch noch dazu.",
+      "origText": "",
+      "name": "Gerhard Schröder",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWYXVOy_NmGoclnh7rmSOOFhQ-fHKkLg56a5gyxWZG1QCM31Es=s120-c-rp-mo-br100",
+      "date": "2026-12-17T09:57:24.774303Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqnmVFybrPfjaFZFChxqvSjtqwfpGfIhWIrc0tmi0N8kMskSGgfD08i2XQ3DjnnJSZGFfDfhGQ",
+      "rating": 5,
+      "feedbackText": "Starke Werkstatt, faire Preise, nette Leute. Mehr braucht man nicht",
+      "origText": "",
+      "name": "Ein Google-Nutzer",
+      "photoUrl": "https://lh3.googleusercontent.com/a/default-user=s120-c-br100",
+      "date": "2026-12-17T06:28:34.832376Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqkjTUBcAFZRkBzHJ7bMkftnlBF8tVxtTh1q5YmjQOC-8WPASpmlBOisOUQt_oBx02_6gBJG",
+      "rating": 1,
+      "feedbackText": "Also: 1 Stern weil -> Anfangs sollte meine Mechtronik Repariert werden (Kupplungssensoren) Preis sollte bei ca 270€ liegen. Nach der Diagnose angeblich 1500€ weil die Mechatronic und die Hydraulik kaputt sein sollten. Nach einem Hin und Her haben sie gesagt für 780€ machen sie nur die Hydraulik und dafür könnten sie auch Garantieren. Hatte ich erstmal zugestimmt. Nach kurzem überlegen und eine Nacht drüber schlafen habe ich am nächsten Tag das Angebot Stoniert. 4 Ganze Monate habe ich gewartet das sie mir meine Mechatronic zurücksenden. Nach mehrmaligem Drohen mit dem Anwalt kam meine Mechatronic zurück und das Geld 2 Wochen später auch! Telefonisch ist nie jemand Zu erreichen.\n\nPS: bei meiner Mechatronic waren am Ende nur die Kupplungssensoren defekt. Für 280€ Reparieren lassen und gut.",
+      "origText": "",
+      "name": "Denis Dekic",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWAELz52hV8UFROFBtpoezAUE8kjGTxHWMzOdqvbuj7fcPdoUQ=s120-c-rp-mo-br100",
+      "date": "2026-12-10T19:11:23.261013Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
@@ -31,13 +67,13 @@
       "location": "Berlin"
     },
     {
-      "id": "AbFvOqlJbIbcQOa4LHkofIQc0coZhCipyoKPit-e74GLPaokRo_kuQIml-vFui3HL-xEEm73fA0TIA",
-      "rating": 1,
-      "feedbackText": "NO GO\n\nIm Oktober 2026 habe ich bei HIXA eine generalüberholte DSG-Mechatronik DQ200 für 1.218,99 € gekauft und bezahlt.\nSchon nach kurzer Zeit ist erneut ein Problem aufgetreten. Deshalb habe ich die Mechatronik wieder zu HIXA gebracht, um den Fehler überprüfen zu lassen.\nAnstatt sich zunächst mit dem Garantieanspruch auseinanderzusetzen, wurde von mir eine zusätzliche Zahlung von 396 € verlangt, nur damit überhaupt eine Diagnose durchgeführt wird. Damit war ich nicht einverstanden und habe meine Mechatronik wieder mitgenommen.\n\nBesonders enttäuschend fand ich den Umgang mit mir als Kunden. Ich hätte nach einer so teuren Reparatur und der beworbenen zweijährigen Garantie einen anderen Kundenservice erwartet.\nWenn ein Produkt nach so kurzer Zeit erneut Probleme macht, erwarte ich Unterstützung und eine faire Lösung und nicht direkt die nächste Zahlungsforderung.\nLeider kann ich meine bisherige Erfahrung mit HIXA nicht empfehlen. Ich hoffe, dass die Geschäftsleitung diesen Fall ernst nimmt und ihre Kunden künftig besser behandelt.",
+      "id": "AbFvOqlpHxhIEjdFTCztyUllfxJK7rQWsvBHZB7nXY9QeOXLzdeuuOXtonoHHkBIBQnw7VN_piyCuA",
+      "rating": 5,
+      "feedbackText": "Maks hat sofort gesehen was los ist und zügig geholfen. Top Mann.",
       "origText": "",
-      "name": "BINNI K",
-      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocI4qJcCi6sfd-cWP4RXz6qnPZJgjwzyCe9okQiruns68PW89w=s120-c-rp-mo-br100",
-      "date": "2026-12-09T17:04:13.862377Z",
+      "name": "Felix Glückskind",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXmJjTwEuH3edUshfv9DHi3vnovvY1IzPG37Ox1A6KW6oh2MC4=s120-c-rp-mo-br100",
+      "date": "2026-12-09T23:07:40.500262Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
@@ -127,18 +163,6 @@
       "location": "Berlin"
     },
     {
-      "id": "AbFvOqkbU09Dl15YtEW3fKG-zkpXCuCQkz3gZxabw4lhozuFl_e2rdsfkVW3rKKKuAveb7laWNHxgA",
-      "rating": 1,
-      "feedbackText": "Leider kann ich es nicht empfehlen. Zum Glück habe ich nur Zeit, nicht aber Geld verloren. In meinem Fall ging es lediglich um die Reparatur der Buchse am Controller. Leider schlugen sie vor, den gesamten Controller durch einen neuen zu ersetzen, obwohl das Telefongespräch vielversprechend klang. Ein ganzer Fahrtag umsonst.",
-      "origText": "Niestety nie polecam. Na szczęście tylko straciłem czas a nie pieniądze. W moim przypadku chodziło o naprawę gniazda w sterowniku,niestety zaproponowano mi wymianę całego sterownika na nowy choć przez telefon rozmowa wydawała się być obiecująca. Dzień jazdy stracony.",
-      "name": "Jaroslaw Sasien",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVgIZcaMCTlrsPYzDau3tVQUPee7AjcgwIrydnjm1vJ-wF0Hrgs=s120-c-rp-mo-br100",
-      "date": "2026-12-03T18:14:28.899657Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
       "id": "AbFvOqmeSO_AAU0ykH9k3nJx_dpas_A7rl5Kdc0QfRYMcrHy559z5oCU5j_MLAqqAbQcvOdf1ZGC8w",
       "rating": 5,
       "feedbackText": "DQ200 Mechatronik im Austausch geholt und einbauen lassen. Anna hat mir vorher anhand der Getriebenummer genau das richtige Teil rausgesucht. Passt perfekt, fährt wieder 1A.",
@@ -175,18 +199,6 @@
       "location": "Berlin"
     },
     {
-      "id": "AbFvOqnsmpiH9z_MtKTWMsKUSngo25c1aqZuT2BFbUkPiLxdOj8oBW7m6S9lhmk1UAuJuvXfFdyF4A",
-      "rating": 1,
-      "feedbackText": "Bin hin für eine Zweitmeinung, für selbe angebotene Arbeit erheblich höherer Preis. Kommunikation läuft ausschließlich übers Telefon, nicht mit dem Personal vor Ort. Bei der Dringlichkeit der Reparatur wurde übertrieben und Druck gemacht, das Fahrzeug direkt vor Ort zu lassen.\nPositiv anzumerken ist, dass kein Termin notwendig war und die Diagnose zügig durchgeführt wurde.",
-      "origText": "",
-      "name": "Nora",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU6fy6KFj1NuBx3gxF9-uGXjY7hPabDt31T_lETVaX0TdTxRc8=s120-c-rp-mo-br100",
-      "date": "2026-12-01T12:34:18.334018Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
       "id": "AbFvOqmsZVTTRAyEvWfXHMHHX-hcfr46CvGJlSnjycGBB6JG58W8S-zSWuTFK1KjFPt-XK9yIRyvxw",
       "rating": 5,
       "feedbackText": "Meine Bestellung bei HIXA ist inzwischen angekommen. Zwar hat sich die Lieferung etwas verzögert, aber letztendlich hat alles gut geklappt. Die Ware ist angekommen und ich bin zufrieden. Vielen Dank an HIXA für die Lieferung und den Service. Ich würde jederzeit wieder bestellen!",
@@ -206,18 +218,6 @@
       "name": "Stefan Zielgruppe",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjW37YTqHo0hV5vjCurP8g3p-ZMpJTh-dh0CJrap7ZQ3b6cS67k=s120-c-rp-mo-br100",
       "date": "2026-11-28T11:14:31.391485Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqlJ6H6_b2lv7Bw-4FNILgygpXzPR6C2N7md1-qW3YgyJisxors2lN2BD-_RvJqSSvRNWQZ_",
-      "rating": 1,
-      "feedbackText": "I Bereits im Vorfeld hatte ich telefonisch mit einer freundlichen Mitarbeiterin geklärt, dass lediglich die Kupplung eingestellt werden muss. Nach meiner Einschätzung handelt es sich dabei um einen Arbeitsaufwand von maximal 30 Minuten.\n\nNach einer Anfahrt von 500 km wurde mir vor Ort mitgeteilt, dass ich für diese Leistung 600 € bezahlen sollte. Ich war sprachlos und zutiefst enttäuscht. Daraufhin bin ich frustriert wieder 500 km zurückgefahren und habe noch am selben Abend eine andere Werkstatt aufgesucht. Dort wurde die Kupplung für lediglich 100 € eingestellt.\n\nSelbstverständlich muss jedes Unternehmen Geld verdienen. Dafür habe ich auch vollstes Verständnis. Aber für eine solche Leistung 600 € zu verlangen, nachdem ein Kunde extra 500 km angereist ist, empfinde ich persönlich als absolut unangemessen und unfair.\n\nEs ist wirklich traurig, dass man nach einem freundlichen Telefongespräch eine solche Erfahrung machen muss. Insgesamt 1.000 km Fahrt, verlorene Zeit, unnötige Fahrtkosten und eine große Enttäuschung. 😢\n\nIch kann aufgrund meiner persönlichen Erfahrung diese Firma leider nicht weiterempfehlen. Ich rate jedem Kunden, sich vor der Anreise einen verbindlichen Preis schriftlich bestätigen zu lassen.\n\nSehr schade, dass mit Kunden so umgegangen wird!",
-      "origText": "",
-      "name": "Franken",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUdiDJbrHip5hzNcj9rppAJce_za3JEFJVjt1tjCC9IfiQhrRU=s120-c-rp-mo-br100",
-      "date": "2026-11-27T16:18:11.139481Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
@@ -1130,18 +1130,6 @@
       "name": "GiS",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWioMtPV04Uojw4I331cZXM66zkem1Q9mnoC3Mvcu5KkXYWJXaWuw=s120-c-rp-mo-ba12-br100",
       "date": "2025-09-30T12:24:15.100933Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqkjKTYMJQWpVH_uTRsOGPsXtmrVqACfxmB9qOrkqKNxx-A9fw-UuDQ-J5Jbm2521bf-yqSsyA",
-      "rating": 1,
-      "feedbackText": "ACHTUNG sehr schlechte Erfahrung und jedes Wort stimmt zu 100 Prozent!!!!!!(ich möchte meine Erfahrung mit Hixa teilen um andere zu schützen).\nDq200 Golf 7,insgesamt ca.1600-1800 bisher ausgegeben und 2. mal Mechatronik per Post eingeschickt, zurückbekommen, eingebaut und nach einer Woche wieder kaputt mit Ausfallzeiten von insgesamt 15 Wochen.( 2 mal beim Auslesen Druckspeicher Fehler, keinen Druck).\nImmer wird behauptet die anderen seien Schuld zb kfz Meister, die nicht richtig einbauen.\nKosten für Ein/Ausbau übernehmen die nicht. Sie meinte ich soll den Wagen zu Ihnen bringen, eine Distanz von ca 500 km.\nNun wollen sie  das ich die Mechatronik ein 3.mal per Post schicke, mache ich natürlich nicht, da wieder insgesamt ca. 400/500 Euro anfallen (Einbau/Ausbau etc plus Ausfallzeiten). Anna und Pavel sind die Ansprechpartner, die nie ans Tel. gehen (immer im Meeting).\nAls ich das 1.mal die Mechatronik geschickt hatte und anhand der Bewertungen auf Google (leider zu spät) gemerkt habe wie unseriös die Firma ist, habe ich Anna gebeten meine kaputte Mechatronik auf meine Kosten wieder zurückzuschicken, hat sie nicht gemacht und ist am Telefon laut geworden, sodass ich keine andere Wahl hatte.\nMeine Kfz Werkstatt kann das alles bezeugen.Die schlimmste Erfahrung bisher in meinem Leben.",
-      "origText": "",
-      "name": "arian dervishaj",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjW-nEaniglaK7hjTJxfFWLOtwk8cHs-wsMkiRxGa-TytnF5fgd0=s120-c-rp-mo-br100",
-      "date": "2025-05-16T12:29:35.734589Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
