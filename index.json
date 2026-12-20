@@ -3,7 +3,7 @@
     {
       "name": "reviews.bremen.json",
       "bytes": 6476,
-      "sha256": "d71681140e98f4ebd66077fc8bb573177fe4c9b303948de7f7489cea1046667a"
+      "sha256": "616cc400c05f4a45e38df052d5de94c13a15b44f2a4fda25abba3cd58cd7587a"
     },
     {
       "name": "reviews.bremen.summary.json",
@@ -13,7 +13,7 @@
     {
       "name": "reviews.brno.json",
       "bytes": 5701,
-      "sha256": "6f0931753d4f4aa03a31bc8d3f52c2c317a5ad5f22c034da52152c13404e497d"
+      "sha256": "d0d531535e2113248d0c7aa1e7364a59daf62ee73be887e8214ffd95bf76a62c"
     },
     {
       "name": "reviews.brno.summary.json",
@@ -23,27 +23,27 @@
     {
       "name": "reviews.cz.json",
       "bytes": 25166,
-      "sha256": "aa7a4283e29a3130054a1b6c30040a29f7d6f8c739c6db0a9b755f2cd39a338f"
+      "sha256": "d746473991dfdff669128610e2bf9ca0f634317757e091f75b5c40b094d31407"
     },
     {
       "name": "reviews.cz.summary.json",
       "bytes": 145,
-      "sha256": "9f0e6b94e9cf977bb78e11b016c887a21c02c3014154dc7f52c799d63f155d58"
+      "sha256": "cbd2310e2d0ccfa49e8fbe797bb4ccbbae50628a65ed2003e1b740a352bca784"
     },
     {
       "name": "reviews.de.json",
-      "bytes": 284529,
-      "sha256": "66db0f1293b56364c386683d16a99b76946d76fb61f94bcdec30bc93e6fe17d7"
+      "bytes": 281848,
+      "sha256": "555076bbd1874255cbd25cbdcce7eed0ec21246d325fea0a5239e819004ee826"
     },
     {
       "name": "reviews.de.summary.json",
       "bytes": 146,
-      "sha256": "c63670021cd60ad2b0057af640c70e4743b6e4db063c63faa9f96eb4a532052d"
+      "sha256": "82c48a6c77683189dc92c837f3daa4b7a0a8c9a841f862cc32087763da3c5b9f"
     },
     {
       "name": "reviews.detmold.json",
       "bytes": 6419,
-      "sha256": "a263e9c421ba17f234befa645664afcc87f79bf52d198b4dfcf260902ae3d4df"
+      "sha256": "679a40eb6b0eb94af851ddd0f3be4eb407a65748135dfb3f46870c0d9e92bcfa"
     },
     {
       "name": "reviews.detmold.summary.json",
@@ -53,7 +53,7 @@
     {
       "name": "reviews.dortmund.json",
       "bytes": 20231,
-      "sha256": "ab7e881318b69796dfcb1adf9edd32b7497c359966c6801e64cc140636f28afa"
+      "sha256": "191ac1f28be275cc5b808224d4391334f89a33287eea16afe9767023ab421a66"
     },
     {
       "name": "reviews.dortmund.summary.json",
@@ -63,7 +63,7 @@
     {
       "name": "reviews.dresden-flensburger.json",
       "bytes": 6290,
-      "sha256": "c014fccbe4a5f791692c36093a90a1b2b94e2ff308ffb814fa8f1e3489c57e6f"
+      "sha256": "d96e17014c634ecb939eb0049f91fad211af36924d96d2440ca1188967b61599"
     },
     {
       "name": "reviews.dresden-flensburger.summary.json",
@@ -73,7 +73,7 @@
     {
       "name": "reviews.dresden.json",
       "bytes": 4236,
-      "sha256": "711da36147dd560722acb121d0bb7921c006ec26cca0795094be63288e8cc49d"
+      "sha256": "5848a7053af28f5d2912e471431b2675a2fcbcac9325b3e297a7b2df861c168d"
     },
     {
       "name": "reviews.dresden.summary.json",
@@ -83,7 +83,7 @@
     {
       "name": "reviews.essen.json",
       "bytes": 5763,
-      "sha256": "bcdd8c9ee210f1219a0563f07f92ec566cf61d0ccfd92eafc846234b4186adf0"
+      "sha256": "18d0637c28b24be4d61b7a9b88debdecb630523b2a261ab086d6f166f6aab321"
     },
     {
       "name": "reviews.essen.summary.json",
@@ -93,7 +93,7 @@
     {
       "name": "reviews.koln.json",
       "bytes": 6625,
-      "sha256": "0601e8a62beb24b1e5a3203043b7a2ebd3a5d0a121a3480a0fb1e9ebade6a924"
+      "sha256": "0c8ac7164a981013984e4ae4959c30872eb3213684b1dc9ce946d075cb42582a"
     },
     {
       "name": "reviews.koln.summary.json",
@@ -103,7 +103,7 @@
     {
       "name": "reviews.konstanz.json",
       "bytes": 3527,
-      "sha256": "945739ed76f5621507eb2d112a71ddc52efafeed9f1ed3d769b735b3280147a1"
+      "sha256": "e4897608e64164ec7bbd7d0be89b70a750e4d574114fc7f18bdb6052b6a81a61"
     },
     {
       "name": "reviews.konstanz.summary.json",
@@ -113,7 +113,7 @@
     {
       "name": "reviews.liberec.json",
       "bytes": 8841,
-      "sha256": "9a92f33e5842b467a47cfa29e3899e417abfeb0f67cca97f843b8526340741ac"
+      "sha256": "e93cc9d500ba6efc72bdb4bc7d2e2d4ebe0224652b55ef636e361055805a9ec2"
     },
     {
       "name": "reviews.liberec.summary.json",
@@ -123,7 +123,7 @@
     {
       "name": "reviews.olomouc.json",
       "bytes": 6124,
-      "sha256": "0aba1e7fe98a47be9f9aa5537c54c2d432fa7af0e3c3b5b7e0b42f7b94343b2d"
+      "sha256": "98c941ab5e6b9045b78dcb885d46aef0c240152356cc5c1b3557938f546a5224"
     },
     {
       "name": "reviews.olomouc.summary.json",
@@ -133,7 +133,7 @@
     {
       "name": "reviews.ostrava.json",
       "bytes": 6410,
-      "sha256": "be2e2df445e5ed083e1fc4dcbcd972e5d2bf21a1e96f390addbe93d2f2d3dc56"
+      "sha256": "73859845553efd10b8e2a24be0bc5cb92fcbd3576a2e0d8cd580c089a6e3573b"
     },
     {
       "name": "reviews.ostrava.summary.json",
@@ -143,7 +143,7 @@
     {
       "name": "reviews.plzen.json",
       "bytes": 7106,
-      "sha256": "6d6b363ad4e6e0d2a48c9aa5129f60709fafb13b370bdb89791cd49195d1b6db"
+      "sha256": "e216635545b5d53ca008e79a6156774af5baeceea4b98438c1965db7ebf1d59b"
     },
     {
       "name": "reviews.plzen.summary.json",
@@ -153,7 +153,7 @@
     {
       "name": "reviews.rostock.json",
       "bytes": 6047,
-      "sha256": "2eaf8ccf40ed34bcdd9b308e7aad9038c0a1dbb058fac0dd5df8065b35022821"
+      "sha256": "cc4c2f9dd28c4c3aea7fa9be0b0fcfc8d92a6a301a7e2ab5c19faaddf910545e"
     },
     {
       "name": "reviews.rostock.summary.json",
@@ -163,7 +163,7 @@
     {
       "name": "reviews.saarbrucken.json",
       "bytes": 3903,
-      "sha256": "3fe518f61ca9a0f2b2df5dd56db548d544eb6b67dcd880619452f7929cdad220"
+      "sha256": "131f01bfa08344db6b00e0fea92f607b9a3eddb88fc8541690a38ff3de11b5a4"
     },
     {
       "name": "reviews.saarbrucken.summary.json",
