@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-21T12:42:10.497Z",
+  "updatedAt": "2026-12-21T23:29:44.315Z",
   "averageRating": 4.9,
-  "totalReviews": 390,
+  "totalReviews": 391,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqmK-lUXH1skvPgCPwkjsSXtrWGwUb1PijJVJXlwEOyQ4vJ6IkvteGN9OLWdNEsYESJQqsNrgw",
+      "rating": 5,
+      "feedbackText": "Kam spontan mit Fehlermeldung vorbei. Vladislav hat kurz ausgelesen, am selben Tag war die Mechatronik getauscht.",
+      "origText": "",
+      "name": "Torsten Gruber",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVPyi2Ko4JOg2z9huLu18hfD1RpkLQRMkzDuuUNrZMyDJ-jaQU=s120-c-rp-mo-br100",
+      "date": "2026-12-21T13:54:01.781875Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqlc1wWbvsg3U0wp6bT4y7unCyN1XYy0G877LGYzoZnx2eX1ojiDrx9VZNOK1_dwo12zxN7ioQ",
       "rating": 5,

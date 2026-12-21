@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-21T12:42:10.965Z",
+  "updatedAt": "2026-12-21T23:29:45.126Z",
   "averageRating": 4.3,
-  "totalReviews": 32,
+  "totalReviews": 33,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqmIiysemvUJvkiT7a21rtdMlh1iU0wFEhsYGZlq3LIyRkdz8F2Iq8n9EuORBMoG2cwNgCKcXw",
+      "rating": 5,
+      "feedbackText": "měla jsem problém s řazením, všechno dobré, už žádné nepříjemné cukání",
+      "origText": "",
+      "name": "Eliška Křečkovská",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUJkw48v-wV3E1YBN_5hij87qr5Fdue2wecKFuzcNmTOtm_RQo=s120-c-rp-mo-br100",
+      "date": "2026-12-21T13:51:31.828991Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqnXcKqp_jM9L1-nAnaXcrzrFF7ynZm8ZGldhIbAcMg7B1DJU_UgN42cQgcPaCmdxfRFgsu_",
       "rating": 5,
@@ -38,6 +50,18 @@
       "name": "Václav Novák",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWs3xxhKB5q9demXnl0YEjuKoQAC3bwr3uZNKqj674PdLmCqPY=s120-c-rp-mo-br100",
       "date": "2026-12-18T07:45:48.803713Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
+    {
+      "id": "AbFvOqlfpf76AicES_4csC8qG8yxBsoAwvTcj3uY9iJrN7UveBd9T2PxbZOy6Tey92jvf6BQ8NQp",
+      "rating": 5,
+      "feedbackText": "(Přeloženo Googlem) ceny jsou normalni, po diagnostice rekli kolik max a vic nechteli. levnejsi nez nova jednotka u prodejce\n\n(Původní)\nceny normalni, po diagnostice rekli kolik max a vic nechteli. levnejsi nez nova jednotka u dealera",
+      "origText": "",
+      "name": "Václav Havel",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXzzhZM8VRscG77tlSWv4UhQ5fnuB1KGNKhROR3ycapgSIOYj4=s120-c-rp-mo-br100",
+      "date": "2026-12-17T09:54:45.183356Z",
       "replyText": "",
       "replyDate": "",
       "location": "Praha"
