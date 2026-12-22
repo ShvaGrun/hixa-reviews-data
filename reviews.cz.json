@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-22T12:28:24.073Z",
+  "updatedAt": "2026-12-22T21:50:54.382Z",
   "averageRating": 4.3,
-  "totalReviews": 34,
+  "totalReviews": 35,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOql4rimN6Px4KpH6gORHiFCvRf3GzPXO2S_Wn5UleroWAqRLKXuZ91uy8MBWcEKsXxbnQ8zC0w",
+      "rating": 5,
+      "feedbackText": "Zajezdil jsem sem poprvé před rokem a už jezdím jen sem. Kluci jsou v pohodě a řeknou věci na rovinu.",
+      "origText": "",
+      "name": "Jakub Přibylovský",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWJ3FfXOu2v8v1j_J7Rx8FM6ZHTc7obxMVFc6HiBZqdkAy84j8=s120-c-rp-mo-br100",
+      "date": "2026-12-22T13:04:50.887741Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqmIiysemvUJvkiT7a21rtdMlh1iU0wFEhsYGZlq3LIyRkdz8F2Iq8n9EuORBMoG2cwNgCKcXw",
       "rating": 5,
