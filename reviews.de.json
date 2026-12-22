@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T23:29:44.315Z",
+  "updatedAt": "2026-12-22T12:28:23.668Z",
   "averageRating": 4.9,
-  "totalReviews": 391,
+  "totalReviews": 392,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -50,6 +50,18 @@
       "name": "Gerhard Schröder",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWYXVOy_NmGoclnh7rmSOOFhQ-fHKkLg56a5gyxWZG1QCM31Es=s120-c-rp-mo-br100",
       "date": "2026-12-17T09:57:24.774303Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqnP272_pl3GsJp4lwv4Ap3REVmsXhL8A3wHRcOTovZdqOnCQQCerKkeaPu56cR5SZimHXPWUA",
+      "rating": 5,
+      "feedbackText": "Kam spontan mit Fehlermeldung vorbei. Vladislav hat kurz ausgelesen, am selben Tag war die Mechatronik getauscht.",
+      "origText": "",
+      "name": "Wolfgang Wut",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVpzJ-ob-bZGl3Zvpg_gZp2ycUjnELkdNd71ossFEL926rkHhM=s120-c-rp-mo-br100",
+      "date": "2026-12-15T11:31:45.746293Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
