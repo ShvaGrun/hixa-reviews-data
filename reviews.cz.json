@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-22T21:50:54.382Z",
+  "updatedAt": "2026-12-23T12:01:51.274Z",
   "averageRating": 4.3,
-  "totalReviews": 35,
+  "totalReviews": 36,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqng6zPAWaHPL6IVFC0yMai0TAaND0VY8V_t9SEq6G1no8l8r3gmmRMaLuWYoFMnnTqSwreqwA",
+      "rating": 5,
+      "feedbackText": "moc diky za normalni pristup, zadny zbytecny reci",
+      "origText": "",
+      "name": "Eliška Schwarzenberg",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXdQgR1Zzm2b4jGPJbDWLWFzU8YmOBsm724oekX6yAeI8YRJD4=s120-c-rp-mo-br100",
+      "date": "2026-12-23T11:39:10.741677Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOql4rimN6Px4KpH6gORHiFCvRf3GzPXO2S_Wn5UleroWAqRLKXuZ91uy8MBWcEKsXxbnQ8zC0w",
       "rating": 5,
