@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-24T12:11:32.318Z",
+  "updatedAt": "2026-12-24T21:52:27.355Z",
   "averageRating": 4.9,
-  "totalReviews": 392,
+  "totalReviews": 393,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqlIcwWMzRQjWm_8DwAAtdfISmF8wEG4bQChoB7xXcSGdwSaxqvlkRwZVGyHPCbFIP7tHLOKlA",
+      "rating": 5,
+      "feedbackText": "alles bestens, schnelle rückmeldung und faire preise",
+      "origText": "",
+      "name": "Uwe Böttcher",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVxI8y2WIJH4V5RFR9V0ReZZBmrDoeajiwWOAfms-EkNQF6UCQ=s120-c-rp-mo-br100",
+      "date": "2026-12-24T14:02:03.924441Z",
+      "replyText": "Vielen Dank für Ihre Bewertung! Es freut uns, dass Sie mit unserer schnellen Rückmeldung und den fairen Preisen zufrieden sind. Ihr HIXA-Team",
+      "replyDate": "2026-12-24T15:46:38.491204Z",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqmK-lUXH1skvPgCPwkjsSXtrWGwUb1PijJVJXlwEOyQ4vJ6IkvteGN9OLWdNEsYESJQqsNrgw",
       "rating": 5,
