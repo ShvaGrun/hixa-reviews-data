@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-25T11:59:09.564Z",
+  "updatedAt": "2026-12-25T21:52:38.671Z",
   "averageRating": 4.4,
-  "totalReviews": 37,
+  "totalReviews": 38,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqmTrL87D-C-ctH_r47P-_NWTCEkZAenbFeOcEPYWGDgrGSRWtlaAVZ8y8MlgylyPINAGqE_6A",
+      "rating": 5,
+      "feedbackText": "Po výměně jednotky v jiným servisu auto vůbec nechytlo. Maks to poladil na dálku přes online kódování a hned to naskočilo. Už žádná chyba na budíkách.",
+      "origText": "",
+      "name": "Ondřej Šindelář",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXLRTchUa7uYv6Z7jF9lDuWEEzy_0OnHt_Jb_eGE-rdODojJm4=s120-c-rp-mo-br100",
+      "date": "2026-12-25T17:30:40.381162Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqkg_RrX28jMBZANIB_2xTnJV5HBBwb8BbbnSbOBD5Gxe37FgzPigJkJjvBpZACVqkyfWXO0",
       "rating": 5,
