@@ -1,23 +1,11 @@
 {
-  "updatedAt": "2026-12-26T11:30:27.033Z",
-  "averageRating": 4,
-  "totalReviews": 8,
+  "updatedAt": "2026-12-26T20:41:22.827Z",
+  "averageRating": 4.4,
+  "totalReviews": 7,
   "mapsUri": "https://maps.google.com/maps?cid=9390025250142498551",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJdy5_0jTDuEcR9y6x6jYSUII",
   "placeId": "ChIJdy5_0jTDuEcR9y6x6jYSUII",
   "items": [
-    {
-      "id": "AbFvOqlNhXbfEtvljN4V33_YcJLBClibESpfZEabZ6s-Kfm5eTgiC12zUYfgmhEI3ZCr9WRR0Z4s",
-      "rating": 1,
-      "feedbackText": "Laut der Hauptniederlassung in Berlin gibt es den Standort nicht mehr !",
-      "origText": "",
-      "name": "Christian Roesner",
-      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLJjJ85Z0zcOjO8UHo4r04Tj08YVrlIIcWGSqh_mwDFGFxLAw=s120-c-rp-mo-br100",
-      "date": "2026-08-21T09:15:54.006615Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Essen"
-    },
     {
       "id": "AbFvOqkZAsmluVuQCCay4kDnXmLKcXjTC5o1SWCF2tEs3eO7ADFHlNJMobUIMlO6eskG1oSspzhOFw",
       "rating": 5,

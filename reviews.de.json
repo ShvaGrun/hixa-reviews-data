@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T11:30:24.553Z",
+  "updatedAt": "2026-12-26T20:41:19.942Z",
   "averageRating": 4.9,
-  "totalReviews": 393,
+  "totalReviews": 395,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -26,6 +26,18 @@
       "name": "Torsten Gruber",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVPyi2Ko4JOg2z9huLu18hfD1RpkLQRMkzDuuUNrZMyDJ-jaQU=s120-c-rp-mo-br100",
       "date": "2026-12-21T13:54:01.781875Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqkAa86tb_NYyV9BfjdvUbVv4gt1l9RZfdMnuu1tYqH8E6XTRowSusx9m3g--UTCEZj2_uWplQ",
+      "rating": 4,
+      "feedbackText": "Termin war um 10, musste 20 min warten... dafür war der tausch der mechatronik am nachmittag schon fertig.",
+      "origText": "",
+      "name": "Florian Liebe",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVQIRurq_OIfrfgSV9YfoWjWwqw9EIW-_ofWY73_ogFi5k_zw=s120-c-rp-mo-br100",
+      "date": "2026-12-19T17:01:08.597565Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
