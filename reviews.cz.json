@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-25T21:52:38.671Z",
+  "updatedAt": "2026-12-26T11:30:25.075Z",
   "averageRating": 4.4,
-  "totalReviews": 38,
+  "totalReviews": 39,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqlO8UOfcPVZpB1K0zY6O2m1jepXrPgez4bgbuE2LlUpIWcHWcafr93YXv6aSrGkfr5VzshRBg",
+      "rating": 5,
+      "feedbackText": "normalni servis, auto opravili presne tak, jak jsme se domluvili",
+      "origText": "",
+      "name": "Vojtěch Vltavský",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWlIDITWjS8pe8VucRDa5TUU4x_loF-lGAZMQcdhmdqioajGqg=s120-c-rp-mo-br100",
+      "date": "2026-12-26T05:00:50.491172Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqmTrL87D-C-ctH_r47P-_NWTCEkZAenbFeOcEPYWGDgrGSRWtlaAVZ8y8MlgylyPINAGqE_6A",
       "rating": 5,
