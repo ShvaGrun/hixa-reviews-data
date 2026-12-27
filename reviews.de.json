@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-26T20:41:19.942Z",
+  "updatedAt": "2026-12-27T11:39:05.603Z",
   "averageRating": 4.9,
   "totalReviews": 395,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqkX1Ae9QGf2QnBJtTIvnPDGzde9Y9iE5VYoS1NQFu1CUOqa1lJ5-l2GsJfV4qGe3aJvwUbhxA",
+      "rating": 5,
+      "feedbackText": "Kompetentes Team, schnelle Antworten und 24 Monate Garantie auf die Mechatronik.",
+      "origText": "",
+      "name": "Lieselotte Seeberg",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVrznXjY1mP7jnBza8Emwk1fHOFUwGrEG8AXXu0Va4830h7tRo=s120-c-rp-mo-br100",
+      "date": "2026-12-26T19:32:33.609366Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqlIcwWMzRQjWm_8DwAAtdfISmF8wEG4bQChoB7xXcSGdwSaxqvlkRwZVGyHPCbFIP7tHLOKlA",
       "rating": 5,
