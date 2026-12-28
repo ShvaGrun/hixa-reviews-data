@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-27T21:17:39.933Z",
+  "updatedAt": "2026-12-28T13:58:18.338Z",
   "averageRating": 4.4,
-  "totalReviews": 39,
+  "totalReviews": 40,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqkLk3_IbK6B4_aXQRx3Dopvkxqq5S8Page3ue5KDRzDo4qe2swLJll15nAA1hddfibvA3vONQ",
+      "rating": 5,
+      "feedbackText": "Byl jsem tu poprvé podle známého a hned mi sedl přístup. Normální poctivá práce.",
+      "origText": "",
+      "name": "Tomáš Novák",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUiXlu4eeq7ZVuHDEKNQEcP7Y-VgZAm7ZU22JuESo0G9CMP3iA=s120-c-rp-mo-br100",
+      "date": "2026-12-28T02:09:40.437592Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqlO8UOfcPVZpB1K0zY6O2m1jepXrPgez4bgbuE2LlUpIWcHWcafr93YXv6aSrGkfr5VzshRBg",
       "rating": 5,

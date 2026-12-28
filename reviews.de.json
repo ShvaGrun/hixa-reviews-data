@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:17:39.376Z",
+  "updatedAt": "2026-12-28T13:58:17.779Z",
   "averageRating": 4.9,
   "totalReviews": 395,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
@@ -38,6 +38,18 @@
       "name": "Torsten Gruber",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVPyi2Ko4JOg2z9huLu18hfD1RpkLQRMkzDuuUNrZMyDJ-jaQU=s120-c-rp-mo-br100",
       "date": "2026-12-21T13:54:01.781875Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqmaPxFLIGtBMGiZhihCSBIBsc_Ug3W1Jq3YRFh8ABQ5ah1_1SHOQmTSWFysiOgZUCkmAkkANA",
+      "rating": 5,
+      "feedbackText": "etwas schwer zu finden! aber die dame am empfang war mega nett.",
+      "origText": "",
+      "name": "Jonas Schimmelpfennig",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXhuoNJsisypy0ChFVXxVeMCwU0qr_8ieimQF3LPwkl_yDxHrk=s120-c-rp-mo-br100",
+      "date": "2026-12-21T00:14:50.605646Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
