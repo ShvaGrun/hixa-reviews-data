@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T13:58:17.779Z",
+  "updatedAt": "2026-12-29T00:53:19.607Z",
   "averageRating": 4.9,
-  "totalReviews": 395,
+  "totalReviews": 396,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -28,6 +28,18 @@
       "date": "2026-12-24T14:02:03.924441Z",
       "replyText": "Vielen Dank für Ihre Bewertung! Es freut uns, dass Sie mit unserer schnellen Rückmeldung und den fairen Preisen zufrieden sind. Ihr HIXA-Team",
       "replyDate": "2026-12-24T15:46:38.491204Z",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqmp3aI5Yhd9vf9I9RXvyF5Sjr7gYzm95uT2HE9dkqRfXOp4qxJyw8gus-9hxVoNrj45GR0MxQ",
+      "rating": 1,
+      "feedbackText": "Teuer, hat ewig gedauert, und am Ende funktioniert die Mechatronikeinheit immer noch nicht – 1200 € Verlust.\n\nDas Problem lag am Druck und der Platine. Sie wurde ausgetauscht, die Firmware von der alten Steuereinheit übertragen und zurückgeschickt. Sie war nicht richtig montiert, die Schrauben waren nicht fest genug angezogen. Ich fand eine herumliegende Schraube und ein paar Plastikspäne in der Mechatronikeinheit, aber der Druckfehler blieb bestehen. Die Pumpe fördert ständig Öl und hält den Druck überhaupt nicht. Sie sollte 50 bar liefern, aber maximal fördert sie nur 12 bar. Ich kann sie nicht empfehlen! Es gibt keine Bestätigung der durchgeführten Arbeiten, nur leere Versprechungen!",
+      "origText": "Дорого, очень долго, в итоге мехатроник как не работал так и не работает 1200€  минус.\nПроблема была с давлением и с платой ее заменили, прошивку записали со старого блока управления, и прислали обратно, не собрана, болты не дотянутые, нашел болтик в мехатронике который там валялся, какая-то пластмассовая стружка, а ошибка по давлению так и осталась, насос беспрерывно качает масло и ге держит вообще, должно быть 50 бар, максимум накачивает до 12.\nНе рекомендую!!! нет никакого подтверждения о сделанной работе кроме пустых слов !!!",
+      "name": "Ярослав Денека",
+      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocLqqY4WoFaJV_WvY14wCdQ-2pP96OIyeOzDb9HK8py-quyfKA=s120-c-rp-mo-br100",
+      "date": "2026-12-21T20:03:40.890799Z",
+      "replyText": "",
+      "replyDate": "",
       "location": "Berlin"
     },
     {

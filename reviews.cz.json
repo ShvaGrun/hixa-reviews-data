@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-28T13:58:18.338Z",
+  "updatedAt": "2026-12-29T00:53:20.126Z",
   "averageRating": 4.4,
-  "totalReviews": 40,
+  "totalReviews": 41,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqkisjmMhoHGq_E2TtyWkC8RkO5QSMGUh8QWZGaOs36Ivm0MSFvGuLZjIZOyBxNz5CavJm6v",
+      "rating": 5,
+      "feedbackText": "na passatu pres 220 tisic, odesel setrvak a zacala blbnout i skrin. udelal jsem to tam naraz v praze. levny to uplne nebylo, ale udelali vsechno najednou a dali rok zaruky",
+      "origText": "",
+      "name": "Radek Černý",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXUE8zhZNUudhG2R_keB5rVxsHZAk6RGRirgL93IMQYJ9LBrw0=s120-c-rp-mo-br100",
+      "date": "2026-12-28T16:24:40.257058Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqkLk3_IbK6B4_aXQRx3Dopvkxqq5S8Page3ue5KDRzDo4qe2swLJll15nAA1hddfibvA3vONQ",
       "rating": 5,
