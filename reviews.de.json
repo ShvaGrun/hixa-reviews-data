@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T00:53:19.607Z",
+  "updatedAt": "2026-12-29T13:21:53.828Z",
   "averageRating": 4.9,
-  "totalReviews": 396,
+  "totalReviews": 397,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -134,18 +134,6 @@
       "name": "Horst-Dieter Krause",
       "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWp7ecmG2RC_KUBGpkmwT50gazfv3mN7bIrIv_yb8oouLjphZE=s120-c-rp-mo-br100",
       "date": "2026-12-12T23:47:18.254259Z",
-      "replyText": "",
-      "replyDate": "",
-      "location": "Berlin"
-    },
-    {
-      "id": "AbFvOqkjTUBcAFZRkBzHJ7bMkftnlBF8tVxtTh1q5YmjQOC-8WPASpmlBOisOUQt_oBx02_6gBJG",
-      "rating": 1,
-      "feedbackText": "Also: 1 Stern weil -> Anfangs sollte meine Mechtronik Repariert werden (Kupplungssensoren) Preis sollte bei ca 270€ liegen. Nach der Diagnose angeblich 1500€ weil die Mechatronic und die Hydraulik kaputt sein sollten. Nach einem Hin und Her haben sie gesagt für 780€ machen sie nur die Hydraulik und dafür könnten sie auch Garantieren. Hatte ich erstmal zugestimmt. Nach kurzem überlegen und eine Nacht drüber schlafen habe ich am nächsten Tag das Angebot Stoniert. 4 Ganze Monate habe ich gewartet das sie mir meine Mechatronic zurücksenden. Nach mehrmaligem Drohen mit dem Anwalt kam meine Mechatronic zurück und das Geld 2 Wochen später auch! Telefonisch ist nie jemand Zu erreichen.\n\nPS: bei meiner Mechatronic waren am Ende nur die Kupplungssensoren defekt. Für 280€ Reparieren lassen und gut.",
-      "origText": "",
-      "name": "Denis Dekic",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWAELz52hV8UFROFBtpoezAUE8kjGTxHWMzOdqvbuj7fcPdoUQ=s120-c-rp-mo-br100",
-      "date": "2026-12-10T19:11:23.261013Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
@@ -1262,6 +1250,18 @@
       "name": "Marek Karwan",
       "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocIbeZSiI08Y0GmdoHnL-PlNrBuHbe0gUXEVUr3oplQEAO62gA=s120-c-rp-mo-ba12-br100",
       "date": "2025-06-16T14:58:36.787019Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqleoTMqCygQI1cUPmJKVYfclL1N8xikNvsFDtm6SGwhplVq0RmPIBxxpP75Qi1A_0QPZo88",
+      "rating": 5,
+      "feedbackText": "Die Techniker haben komplexe Fehler effizient behoben. Das Problem wurde sofort erkannt und behoben. Der Service war sehr freundlich und professionell, und mein Auto läuft wieder einwandfrei.",
+      "origText": "Technicy skutecznie naprawiają złożone awarie, problem został natychmiast zidentyfikowany i naprawiony. Obsługa była bardzo miła i profesjonalna, a mój samochód znów działa idealnie.",
+      "name": "Pawel Nieważne",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVIWvRcDtZffRz7pAFHaHGpJi1-pp7XDMklf8Fl4iBrAZsr4r-4=s120-c-rp-mo-br100",
+      "date": "2025-06-16T09:20:14.043114Z",
       "replyText": "",
       "replyDate": "",
       "location": "Berlin"
