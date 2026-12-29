@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-29T13:21:54.274Z",
+  "updatedAt": "2026-12-29T22:36:54.368Z",
   "averageRating": 4.4,
-  "totalReviews": 41,
+  "totalReviews": 42,
   "mapsUri": "https://maps.google.com/maps?cid=17906204332796470007",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJneCe-rLtC0cR9-LkM_idf_g",
   "placeId": "ChIJneCe-rLtC0cR9-LkM_idf_g",
   "items": [
+    {
+      "id": "AbFvOqnq22E4fAT0X6tBcVmmAM-bTOEbAWVf85U1uVIcbEioZ9gyqa3giJwbc--FH5BmZfyz7-uY1w",
+      "rating": 5,
+      "feedbackText": "Skvělí chlapi na dílně. Alexander mi v klidu vysvětlil pár věcí ohledně provozu",
+      "origText": "",
+      "name": "Pepa Novák",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWPkGSnbpr6-eDcyorOwpgM6Tp1d8WFeAdUTg9_e1jpztWuTQA=s120-c-rp-mo-br100",
+      "date": "2026-12-29T16:42:02.358987Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Praha"
+    },
     {
       "id": "AbFvOqkisjmMhoHGq_E2TtyWkC8RkO5QSMGUh8QWZGaOs36Ivm0MSFvGuLZjIZOyBxNz5CavJm6v",
       "rating": 5,

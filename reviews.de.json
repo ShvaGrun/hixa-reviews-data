@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-29T13:21:53.828Z",
+  "updatedAt": "2026-12-29T22:36:53.894Z",
   "averageRating": 4.9,
-  "totalReviews": 397,
+  "totalReviews": 398,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "items": [
+    {
+      "id": "AbFvOqkc3BpUcKuVpa11P8jMpePc_Fo7ZtIsOl9SSBhOqg35LULuuY24ZD7FP4DLb37VxGmlKw1P",
+      "rating": 5,
+      "feedbackText": "Bin inzwischen schon mehrmals hier gewesen. Die Jungs wissen einfach, was sie tun, und melden sich immer schnell.",
+      "origText": "",
+      "name": "Uwe Müller",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVgLvTNUKooSr2VtHb2ys64v3kilerhKcXJXYzMilvdBiN64cM=s120-c-rp-mo-br100",
+      "date": "2026-12-29T16:38:13.034647Z",
+      "replyText": "",
+      "replyDate": "",
+      "location": "Berlin"
+    },
     {
       "id": "AbFvOqkX1Ae9QGf2QnBJtTIvnPDGzde9Y9iE5VYoS1NQFu1CUOqa1lJ5-l2GsJfV4qGe3aJvwUbhxA",
       "rating": 5,
@@ -2736,7 +2748,7 @@
       "feedbackText": "Sehr netter Service 👍🏼🩶",
       "origText": "Дуже приємно обслуговування 👍🏼🩶",
       "name": "Tetiana Prylutska",
-      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXcLbY-psF3F48PdXN05owzDPCSCnVkYdD0WYvi1aX3LekZCBnlVQ=s120-c-rp-mo-br100",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjU3D3JCREUb79Hea9VaHnve-GQkZK39lC85m0tUp37iRVAvjcVxRg=s120-c-rp-mo-br100",
       "date": "2023-07-21T15:34:51.501404Z",
       "replyText": "",
       "replyDate": "",
