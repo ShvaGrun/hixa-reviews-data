@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T22:42:14.887Z",
+  "updatedAt": "2026-12-31T12:55:44.231Z",
   "averageRating": 4.9,
-  "totalReviews": 398,
+  "totalReviews": 399,
   "mapsUri": "https://maps.google.com/maps?cid=11109086779721614647",
   "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
   "placeId": "ChIJ8Tdt9SlNqEcRN4VLVJFnK5o",
@@ -40,6 +40,18 @@
       "date": "2026-12-24T14:02:03.924441Z",
       "replyText": "Vielen Dank für Ihre Bewertung! Es freut uns, dass Sie mit unserer schnellen Rückmeldung und den fairen Preisen zufrieden sind. Ihr HIXA-Team",
       "replyDate": "2026-12-24T15:46:38.491204Z",
+      "location": "Berlin"
+    },
+    {
+      "id": "AbFvOqm3Ml8YfOGuYls02Y2SOKqHPyuytx-y789Xr4sdLWOKFIf4TvbFqmnpCsN_Qn09w-1_Tn7GgA",
+      "rating": 5,
+      "feedbackText": "richtig gute jungs, danke euch!",
+      "origText": "",
+      "name": "Dietrich VonBergen",
+      "photoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXYyZnzgjNpCL74EBynQgsdDnuQ5lwPtF7kfE_ziuytkPSeh0s=s120-c-rp-mo-br100",
+      "date": "2026-12-24T11:17:44.811370Z",
+      "replyText": "",
+      "replyDate": "",
       "location": "Berlin"
     },
     {
